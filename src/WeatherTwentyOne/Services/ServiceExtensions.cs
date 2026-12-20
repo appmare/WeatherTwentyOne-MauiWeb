@@ -14,7 +14,7 @@ public static class ServiceProvider
 #elif IOS || MACCATALYST
 			MauiUIApplicationDelegate.Current.Services;
 #else
-			// Other hosts (the MauiWeb web host): the app's own service provider.
+			// Other hosts (the Mauneo web host): the app's own service provider.
 			IPlatformApplication.Current?.Services;
 #endif
 }
